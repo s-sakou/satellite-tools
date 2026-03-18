@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# データファイル（大きいので除外）
+*.tif
+*.TIF
+logs/
+
+# Claude
+.claude/
